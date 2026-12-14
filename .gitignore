@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Datos locales (no subir CSVs pesados)
+data/
+*.csv
